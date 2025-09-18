@@ -1,0 +1,15 @@
+<svg width="34" height="68" viewBox="0 0 34 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_3408_19046)">
+<circle cx="16.7742" cy="51.0984" r="12.7742" fill="#18C4B8" fill-opacity="0.4"/>
+</g>
+<circle cx="16.774" cy="51.1001" r="8.51614" fill="#18C4B8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16.771 1.89258C11.5449 1.89258 7.30859 6.12888 7.30859 11.355C7.30859 16.581 11.5449 20.8173 16.771 20.8173C21.997 20.8173 26.2333 16.581 26.2333 11.355C26.2333 6.12888 21.997 1.89258 16.771 1.89258ZM16.771 7.57C15.7671 7.57 14.8044 7.96877 14.0946 8.67859C13.3848 9.38841 12.986 10.3511 12.986 11.355C12.986 12.3588 13.3848 13.3215 14.0946 14.0313C14.8044 14.7411 15.7671 15.1399 16.771 15.1399C17.7748 15.1399 18.7375 14.7411 19.4473 14.0313C20.1571 13.3215 20.5559 12.3588 20.5559 11.355C20.5559 10.3511 20.1571 9.38841 19.4473 8.67859C18.7375 7.96877 17.7748 7.57 16.771 7.57Z" fill="black"/>
+<path d="M15.2734 48.2578C15.2734 49.0862 15.945 49.7578 16.7734 49.7578C17.6019 49.7578 18.2734 49.0862 18.2734 48.2578L15.2734 48.2578ZM18.2734 48.2578L18.2734 19.8707L15.2734 19.8707L15.2734 48.2578L18.2734 48.2578Z" fill="black"/>
+<defs>
+<filter id="filter0_f_3408_19046" x="0" y="34.3242" width="33.5469" height="33.5488" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_3408_19046"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,69 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter debug_adapter
+
+## exception
+
+FileSystemException: FileSystemException: writeFrom failed, path = '' (OS Error: Broken pipe, errno = 32)
+
+```
+#0      _checkForErrorResponse (dart:io/common.dart:56:9)
+#1      _RandomAccessFile.writeFrom.<anonymous closure> (dart:io/file_impl.dart:885:7)
+#2      _rootRunUnary (dart:async/zone.dart:1422:47)
+<asynchronous suspension>
+#3      _FileStreamConsumer.addStream.<anonymous closure>.<anonymous closure>.<anonymous closure> (dart:io/file_impl.dart:218:21)
+<asynchronous suspension>
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.27.1, on macOS 15.4.1 24E263 darwin-x64, locale en-AE)
+    • Flutter version 3.27.1 on channel stable at /Users/mac/development/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision 17025dd882 (4 months ago), 2024-12-17 03:23:09 +0900
+    • Engine revision cb4b5fff73
+    • Dart version 3.6.0
+    • DevTools version 2.40.2
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 35.0.0)
+    • Android SDK at /Users/mac/Library/Android/sdk
+    • Platform android-35, build-tools 35.0.0
+    • ANDROID_HOME = /Users/mac/Library/Android/sdk
+    • Java binary at: /Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java
+    • Java version OpenJDK Runtime Environment (build 21.0.3+-79915915-b509.11)
+    • All Android licenses accepted.
+
+[✓] Xcode - develop for iOS and macOS (Xcode 16.3)
+    • Xcode at /Applications/Xcode.app/Contents/Developer
+    • Build 16E140
+    • CocoaPods version 1.16.2
+
+[✓] Chrome - develop for the web
+    • Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+[✓] Android Studio (version 2024.2)
+    • Android Studio at /Applications/Android Studio.app/Contents
+    • Flutter plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/9212-flutter
+    • Dart plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/6351-dart
+    • Java version OpenJDK Runtime Environment (build 21.0.3+-79915915-b509.11)
+
+[✓] VS Code (version 1.99.3)
+    • VS Code at /Applications/Visual Studio Code.app/Contents
+    • Flutter extension version 3.108.0
+
+[✓] Connected device (3 available)
+    • 23129RN51X (mobile) • XSS8WORG4TKZSCIR • android-arm    • Android 15 (API 35)
+    • macOS (desktop)     • macos            • darwin-x64     • macOS 15.4.1 24E263 darwin-x64
+    • Chrome (web)        • chrome           • web-javascript • Google Chrome 135.0.7049.115
+
+[✓] Network resources
+    • All expected network resources are available.
+
+• No issues found!
+```
